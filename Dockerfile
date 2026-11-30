@@ -19,11 +19,11 @@ WORKDIR /app
 
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt \
- && find /usr/local/lib/python3.14/site-packages -type d -name tests -prune -exec rm -rf {} + \
- && find /usr/local/lib/python3.14/site-packages -type d -name '__pycache__' -prune -exec rm -rf {} + \
- && rm -rf /usr/local/lib/python3.14/site-packages/pip \
-          /usr/local/lib/python3.14/site-packages/pip-*.dist-info \
-          /usr/local/bin/pip /usr/local/bin/pip3 /usr/local/bin/pip3.14
+ && find /usr/local/lib/python3.15/site-packages -type d -name tests -prune -exec rm -rf {} + \
+ && find /usr/local/lib/python3.15/site-packages -type d -name '__pycache__' -prune -exec rm -rf {} + \
+ && rm -rf /usr/local/lib/python3.15/site-packages/pip \
+          /usr/local/lib/python3.15/site-packages/pip-*.dist-info \
+          /usr/local/bin/pip /usr/local/bin/pip3 /usr/local/bin/pip3.15
 
 # Backend sources (api.py + business-logic modules: analysis, charts,
 # fundamentals, news, search, market_data, cache, serialization, script,
